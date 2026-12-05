@@ -38,8 +38,8 @@ O operador de negação (not) é um operador unitário. or (ou) e and (e) são o
 # Operador not
 
 A operação de negação também é chamada de inversão, pois um valor verdadeiro negado se torna falso e vice-versa
-Tabela verdade do operador **not**
 
+Tabela verdade do operador **not**
 
 | V                     | not V                 |
 | --------------------- | --------------------- |
@@ -69,6 +69,7 @@ O operador **and** resulta verdadeiro apenas quando seus dois operandos forem ve
 # Operador or
 
 A regra fundamental do operador **or** é que ele resulta em falso apenas se seus dois operandos também forem falsos.
+
 Se apenas um de seus operandos for verdadeiro, ou se os dois forem, o resultado da operação será verdadeiro.
 
 | V₁  | V₂  | V₁ or V₂  |
@@ -82,8 +83,12 @@ Se apenas um de seus operandos for verdadeiro, ou se os dois forem, o resultado 
 
 operador **not** primeiro, seguido do operador **and** e **or**
 
+<p>
 True or False and <u>not True</u>
-True or <u>False and False</u>
-<u>True or False</u>
-True
 
+True or <u>False and False</u>
+
+<u>True or False</u>
+
+True
+</p>
