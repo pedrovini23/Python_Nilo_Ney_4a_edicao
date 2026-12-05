@@ -83,12 +83,23 @@ Se apenas um de seus operandos for verdadeiro, ou se os dois forem, o resultado 
 
 operador **not** primeiro, seguido do operador **and** e **or**
 
-<p>
-True or False and <u>not True</u>
+True or False and not True
 
-True or <u>False and False</u>
+True or False and False
 
-<u>True or False</u>
+True or False
 
 True
-</p>
+
+Os operadores relacionais tambem podem ser utilizados em expressoes com operadores lógicos
+
+nesses casos, os operadores relacionais devem ser avaliados primeiro
+salario = 100 e idade = 20
+
+salario > 1000 and idade > 18
+
+100 > 1000 and 20 > 18
+
+False and True 
+
+False
