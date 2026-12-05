@@ -1,3 +1,3 @@
 # Introdução à Programação com Python
 
-![Capa do livro](assets/capa_livro.jpeg)
+![Capa do Livro](./assets/capa_livro.jpg)
