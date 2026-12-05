@@ -1,6 +1,6 @@
 #Complete a tabela a seguir, marcando inteiro ou ponto flutuante dependendo do numero apresentado
 
-n1=5;n2=5.0;n3=4.3;n4=-2;n5=100;n6=1.333
+n1=5; n2=5.0; n3=4.3; n4=-2; n5=100; n6=1.333
 
 print(
       "Número | Tipo numérico\n" +
