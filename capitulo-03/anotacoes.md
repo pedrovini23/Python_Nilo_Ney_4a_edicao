@@ -41,6 +41,7 @@ A operação de negação também é chamada de inversão, pois um valor verdade
 
 Tabela verdade do operador **not**
 
+
 | V                     | not V                 |
 | --------------------- | --------------------- |
 | **True** (verdadeiro) | **False** (falso)     |
@@ -57,12 +58,13 @@ Tabela verdade do operador **not**
 
 O operador **and** resulta verdadeiro apenas quando seus dois operandos forem verdadeiros
 
-| V₁  | V₂  |  V₁ and V₂  |
-|:-:|:-:|:-:|
-| **True**  | **True**  | **True**  |
-| **True** | **False** | **False** |
-| **False** | **True** |**False** |
-| **False**  | **False**  |**False** |
+
+|    V₁    |    V₂    | V₁ and V₂ |
+| :-------: | :-------: | :---------: |
+| **True** | **True** |  **True**  |
+| **True** | **False** |  **False**  |
+| **False** | **True** |  **False**  |
+| **False** | **False** |  **False**  |
 
 ---
 
@@ -72,12 +74,13 @@ A regra fundamental do operador **or** é que ele resulta em falso apenas se seu
 
 Se apenas um de seus operandos for verdadeiro, ou se os dois forem, o resultado da operação será verdadeiro.
 
-| V₁  | V₂  | V₁ or V₂  |
-|:-:|:-:|:-:|
-| **True**  | **True**  |  **True**  |
-| **True**  | **False**  |**True** |
-| **False**  | **True**  |**True** |
-| **False**  | **False**  |**False** |
+
+|    V₁    |    V₂    | V₁ or V₂ |
+| :-------: | :-------: | :--------: |
+| **True** | **True** |  **True**  |
+| **True** | **False** |  **True**  |
+| **False** | **True** |  **True**  |
+| **False** | **False** | **False** |
 
 # Expressão lógica ordem de preferencia
 
@@ -100,6 +103,18 @@ salario > 1000 and idade > 18
 
 100 > 1000 and 20 > 18
 
-False and True 
+False and True
 
 False
+
+# Inversão de condições
+
+
+| Condição | Inversa                                 |
+| ---------- | --------------------------------------- |
+| A          | not A                                   |
+| A > B      | A <= B                                  |
+| A < B      | A >=B                                   |
+| A == B     | A != B                                  |
+| A and B    | not (A and B)<br/> <br />not A or not B |
+| A or B     | not (A or B)<br/> <br />not A and not B |
