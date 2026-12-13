@@ -118,3 +118,14 @@ False
 | A == B     | A != B                                  |
 | A and B    | not (A and B)<br/> <br />not A or not B |
 | A or B     | not (A or B)<br/> <br />not A and not B |
+
+# Atribuição especiais
+
+| Operador  | Exemplo  | Equivalência  |
+|:-:|:-:|:-:|
+| +=  | x += 1  | x = x + 1  |
+| -=  | y -= 1  | y = y - 1  |
+|  *=  | c *= 2  | c = c * 2  |
+|  /=  | d /= 2  | d = d / 2  |
+| **=  |  e **= 2  |e = e ** 2|
+|//= | f //= 4  | f = f // 4  |
