@@ -1,4 +1,4 @@
-# Referencia ao livro pag 142 5.2 Acumuladores
+# Referencia ao livro pag 141,142 5.2 Acumuladores
 
 n=1
 soma = 0
